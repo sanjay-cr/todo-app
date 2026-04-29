@@ -1,0 +1,51 @@
+.bg-container{
+  background-color: #f9fbfe;
+  height: 100vh;
+  font-family: roboto;
+}
+.heading{
+  font-weight: 700;
+  font-size:50px;
+}
+.create-heading{
+  font-weight: 700;
+  font-size:40px;
+}
+.span-heading{
+  font-weight: 300;
+}
+.input-box{
+  width:100%;
+  border:1px solid #e4e7eb;
+  background-color: white;
+  padding:10px;
+  border-radius: 5px;
+  font-size:20px;
+}
+.add-btn{
+  background-color: #4c63b6;
+  color:white;
+  padding:10px 20px;
+  font-size:20px;
+}
+.li-item{
+  list-style: none;
+  width:100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px;
+  margin-top:10px;
+  border-radius:5px;
+  background-color:#e6f6ff;
+  border:5px solid #096f92;
+  border-right:none;
+  border-top:none;
+  border-bottom: none;
+  font-size:20px;
+  padding:10px;
+}
+.dlt-btn{
+  background-color:rgb(73 98 119);
+  color:white
+}
